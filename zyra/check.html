@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zyra — Contact Portal</title>
+
+<style>
+   nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  width:100%;
+  padding:18px 40px;
+  position:fixed;
+  top:0;
+  left:0;
+  z-index:10;
+  border-bottom:1px solid rgba(255,255,255,0.08);
+  box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+.logo{
+  display:flex;
+  align-items:center;
+  gap:1px;
+}
+.logo-svg{
+  width:52px;height:52px;
+  display:flex;align-items:center;justify-content:center;
+  background: radial-gradient(circle at 30% 30%, #ff8a3d, #1b0b2f 60%);
+  border-radius:50%;
+  box-shadow:0 6px 20px rgba(255,138,61,0.15), 0 0 18px rgba(0,142,255,0.06);
+}
+.logo-text{
+  font-size:1.6rem;
+  font-weight:800;
+  color:#fff;
+  text-shadow:
+      0 0  8px rgba(0,229,255,0.85),
+      0 0 22px rgba(0,120,255,0.12);
+}
+ul{list-style:none;display:flex;gap:28px;align-items:center}
+ul li a{
+  text-decoration:none;
+  color:rgba(255,255,255,0.92);
+  font-weight:600;
+  font-size:1.02rem;
+  transition:all .18s ease;
+  pointer-events:auto;
+  padding:6px 8px;border-radius:6px;
+}
+ul li a:hover{
+  color:#ff963f;
+  text-shadow:0 0 10px rgba(255,150,63,0.9);
+  transform:translateY(-2px);
+  background:rgba(255,255,255,0.02);
+}
+/* ======== FOOTER (Glass Style) ======== */
+footer{
+  position:fixed;
+  bottom:0;
+  left:0;
+  width:100%;
+  text-align:center;
+  padding:12px 0;
+  font-size:0.9rem;
+  color:#bfe9ff;
+  backdrop-filter:blur(10px);
+  border-top:1px solid rgba(255,255,255,0.08);
+  box-shadow:0 0 20px rgba(0,0,0,0.3);
+  z-index:5;
+}
+footer span{
+  color:#ff963f;
+}
+    </style>
+    </head>
+<body>
+<nav>
+      <div class="logo">
+        <!-- SVG stylized Z logo (neon stroke) -->
+        <div class="logo-svg" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1">
+                <stop offset="0%" stop-color="#ff963f"/>
+                <stop offset="100%" stop-color="#00e5ff"/>
+              </linearGradient>
+              <filter id="f1" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur stdDeviation="3" result="b"/>
+                <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+            </defs>
+            <!-- circular glow bg -->
+            <circle cx="50" cy="50" r="45" fill="url(#g1)" opacity="0.14"/>
+            <!-- stylized 'Z' path -->
+            <path d="M20 20 H78 L22 80 H80" fill="none" stroke="url(#g1)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" filter="url(#f1)"/>
+          </svg>
+         </div>
+        <div class="logo-text">YRA</div>
+      </div>
+
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="life.html">Life on Zyra</a></li>
+        <li><a href="ai.html">AI Core</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <!-- FOOTER -->
+<footer>
+  © 2025 <span>Zyra Network</span>. All transmissions secure.
+</footer>
+
+</body>
+</html>
